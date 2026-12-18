@@ -1,0 +1,28 @@
+# Secrets & credentials
+.env
+.env.example
+credentials.json
+token.json
+
+# Temporary / regenerable files
+.tmp/
+PROGRESS.md
+
+# Agent instructions (local only)
+CLAUDE.md
+
+# WAT scaffolding (local only)
+tools/
+workflows/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
